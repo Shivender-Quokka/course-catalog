@@ -15,3 +15,10 @@ export interface Course {
     "image": string,
     "reviews": Review[]
 }
+
+export interface ApiResponse<T> {
+  status: boolean;
+  code: number;
+  data: T;
+  message: string;
+}
