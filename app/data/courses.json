@@ -1,0 +1,44 @@
+[
+    {
+        "id": "c1",
+        "title": "React Fundamentals",
+        "category": "Frontend",
+        "level": "Beginner",
+        "rating": 4.6,
+        "duration": 6,
+        "description": "Learn React basics: components, hooks, and tooling.",
+        "image": "https://via.placeholder.com/300",
+        "reviews": [
+            {
+                "id": "r1",
+                "author": "Asha",
+                "text": "Great start!"
+            }
+        ]
+    },
+    {
+        "id": "c2",
+        "title": "Advanced State Management",
+        "category": "Frontend",
+        "level": "Advanced",
+        "rating": 4.8,
+        "duration": 8,
+        "description": "Patterns for scaling state in large apps.",
+        "image": "https://via.placeholder.com/300",
+        "reviews": []
+    },
+    {
+        "id": "c3",
+        "title": "Node API Design",
+        "category": "Backend",
+        "level": "Intermediate",
+        "rating": 4.2,
+        "duration": 5,
+        "description": "Designing and building robust APIs with Node.js.",
+        "image": "https://via.placeholder.com/300",
+        "reviews": []
+    }
+]
+
+
+export default courses
