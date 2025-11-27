@@ -3,12 +3,12 @@
 import { useEffect, useState } from "react";
 import { ApiResponse } from "../types";
 
-export default function useFetch<T>(url: string): {
+export default function useFetch<T>(url: string,): {
   data: T | null;
   isLoading: boolean;
   error: unknown;
 } {
-  const [data, setData] = useState<ApiResponse<T> | null>(null);
+  const [data, setData] = useState<T | null>(null);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<unknown | null>(null);
 
@@ -16,8 +16,8 @@ export default function useFetch<T>(url: string): {
     async function fetchData() {
       try {
         const response = await fetch(url);
-        const resData = (await response.json()).data as ApiResponse<T>;
-        setData(resData);
+        const resData = (await response.json()) as ApiResponse<T>;
+        setData(resData.data);
       } catch (error) {
         setError(error);
       } finally {
