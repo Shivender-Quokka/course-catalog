@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "__test__/page.test.tsx", "jest.setup.ts"  ],
   "exclude": ["node_modules"]
 }
