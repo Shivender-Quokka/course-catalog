@@ -1,10 +1,9 @@
-import Header from "./components/Header";
+import CourseList from "./_components/CourseList";
 
 export default function Home() {
   return (
-    <div className="">
-      <Header />
-      <main className=""></main>
-    </div>
+    <main className="flex-1 overflow-hidden p-4">
+      <CourseList />
+    </main>
   );
 }
