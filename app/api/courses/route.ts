@@ -1,4 +1,4 @@
-import courses from "@/app/data/courses.json";
+import courses from "@/data/courses.json";
 import { NextResponse } from "next/server";
 
 
